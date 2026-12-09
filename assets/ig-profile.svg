@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e0f2fe" />
+      <stop offset="52%" stop-color="#eef2ff" />
+      <stop offset="100%" stop-color="#fce7f3" />
+    </linearGradient>
+    <radialGradient id="rim" cx="72%" cy="24%" r="65%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32" />
+      <stop offset="55%" stop-color="#818cf8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="suit" x1="120" y1="260" x2="280" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#bg)" />
+  <rect width="400" height="400" fill="url(#rim)" />
+
+  <!-- Subtle Aura Ring -->
+  <circle cx="200" cy="175" r="115" stroke="#6366f1" stroke-opacity="0.22" stroke-width="1.5" />
+  <circle cx="200" cy="175" r="138" stroke="#0ea5e9" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="5 7" />
+
+  <!-- Stylized Portrait Silhouette -->
+  <path d="M88 400 C88 318 135 278 200 278 C265 278 312 318 312 400 Z" fill="url(#suit)" />
+  <path d="M168 278 L200 326 L232 278" stroke="#93c5fd" stroke-opacity="0.8" stroke-width="2" fill="none" />
+  <rect x="179" y="232" width="42" height="54" rx="18" fill="#f1d5c4" />
+  <circle cx="200" cy="178" r="56" fill="#f6dfd0" />
+  <!-- Hair -->
+  <path d="M144 170 C142 126 172 104 205 106 C242 108 260 132 256 172 C244 150 226 142 202 142 C176 142 156 152 144 170 Z" fill="#1e293b" />
+  <!-- Minimalist Glasses -->
+  <rect x="164" y="166" width="29" height="19" rx="6" stroke="#1e293b" stroke-width="2.5" fill="#ffffff" fill-opacity="0.45" />
+  <rect x="207" y="166" width="29" height="19" rx="6" stroke="#1e293b" stroke-width="2.5" fill="#ffffff" fill-opacity="0.45" />
+  <line x1="193" y1="175" x2="207" y2="175" stroke="#1e293b" stroke-width="2.5" />
+
+  <!-- Subtle Badge Watermark -->
+  <text x="200" y="374" text-anchor="middle" fill="#cbd5e1" font-family="-apple-system, Inter, sans-serif" font-size="12" font-weight="600" letter-spacing="1.8">REPLACE WITH IG PHOTO</text>
+</svg>

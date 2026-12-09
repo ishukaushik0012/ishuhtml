@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ishu Kaushik — Personal Space. MBA (HR) at Bennett University & BCA Graduate from SRM University, Sonepat. People Strategy, HR Tech & Digital Craft." />
+  <meta name="author" content="Ishu Kaushik" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Ishu Kaushik | People Strategy, HR Tech & Personal Space" />
+  <meta property="og:description" content="MBA (Human Resources) at Bennett University | BCA from SRM University, Sonepat." />
+  <meta property="og:type" content="website" />
+
+  <title>Ishu Kaushik | Personal Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Minimal Light Gradient Mesh Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="gradient-orb orb-1"></div>
+    <div class="gradient-orb orb-2"></div>
+    <div class="gradient-orb orb-3"></div>
+    <div class="gradient-orb orb-4"></div>
+    <div class="ambient-frost"></div>
+  </div>
+
+  <!-- Unique Left-Margin IG Photo & Identity Rail -->
+  <aside class="ig-left-rail" aria-label="Instagram Profile Highlight">
+    <div class="ig-card">
+      <div class="ig-ring-wrap">
+        <div class="ig-gradient-ring">
+          <!-- Replace assets/ig-profile.svg with your real IG photo (e.g., assets/my-ig-photo.jpg) -->
+          <img
+            src="assets/ig-profile.svg"
+            alt="Ishu Kaushik Instagram style portrait"
+            class="ig-avatar"
+            id="ig-avatar-img"
+          />
+        </div>
+        <span class="ig-live-badge" title="Active Space">IG</span>
+      </div>
+
+      <div class="ig-meta">
+        <span class="ig-handle">@ishu.kaushik</span>
+        <span class="ig-tagline">MBA (HR) &bull; BCA</span>
+      </div>
+
+      <label class="ig-upload-btn" for="ig-photo-picker" title="Preview your own IG photo locally">
+        Preview Photo
+        <input type="file" id="ig-photo-picker" accept="image/*" hidden />
+      </label>
+
+      <div class="ig-divider" aria-hidden="true"></div>
+
+      <div class="ig-rail-links">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">IG</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">IN</a>
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GH</a>
+        <a href="mailto:ishukaushik0012@gmail.com" aria-label="Email">&#9993;</a>
+      </div>
+    </div>
+
+    <div class="rail-vertical-label" aria-hidden="true">
+      <span>ISHU KAUSHIK &bull; PERSONAL EDITION</span>
+    </div>
+  </aside>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Ishu Kaushik Home">
+        <span class="brand-monogram">IK</span>
+        <span class="brand-name">Ishu Kaushik</span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#education">Journey</a>
+        <a href="#skills">Toolkit</a>
+        <a href="#projects">Work</a>
+        <a href="#experience">Highlights</a>
+        <a href="#contact">Connect</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle color theme"
+          title="Switch Dark / Light theme"
+        >
+          <svg class="icon-sun" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn btn-sm btn-primary hide-mobile">Say Hello</a>
+
+        <button
+          type="button"
+          class="icon-btn mobile-toggle"
+          id="mobile-menu-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-shell">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            MBA (HR) @ Bennett University &bull; BCA @ SRM Sonepat
+          </div>
+
+          <h1 class="hero-title">
+            I’m <span class="gradient-text">Ishu Kaushik</span>.<br />
+            Designing <span class="outline-text">People-First</span> Systems Powered by Tech.
+          </h1>
+
+          <p class="hero-subtitle">
+            Personal digital space blending my technical roots in <strong>Computer Applications (BCA)</strong>
+            with modern <strong>Human Resources (MBA-HR)</strong>—exploring how people analytics, HR technology,
+            and thoughtful workplace culture shape great organizations.
+          </p>
+
+          <div class="target-chips" aria-label="Focus Tracks">
+            <span class="focus-chip">HR Business Partner (HRBP)</span>
+            <span class="focus-chip">People Analytics &amp; HR Tech</span>
+            <span class="focus-chip">Talent &amp; Culture Strategy</span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore My Work &rarr;</a>
+            <a href="#education" class="btn btn-outline">Academic Journey</a>
+          </div>
+        </div>
+
+        <!-- Minimal Glass Hero Feature Card -->
+        <aside class="hero-card reveal" aria-label="Personal Snapshot">
+          <div class="hero-card-glow" aria-hidden="true"></div>
+
+          <div class="profile-badge">
+            <div class="ig-gradient-ring small">
+              <img
+                src="assets/ig-profile.svg"
+                alt="Ishu Kaushik portrait"
+                class="ig-avatar-small"
+                id="hero-avatar-img"
+              />
+            </div>
+            <div>
+              <h2>Ishu Kaushik</h2>
+              <p>MBA (HR) &bull; BCA Graduate</p>
+            </div>
+          </div>
+
+          <ul class="quick-facts">
+            <li>
+              <span class="fact-label">Postgrad</span>
+              <span class="fact-value">MBA (HR) — Bennett Univ.</span>
+            </li>
+            <li>
+              <span class="fact-label">Undergrad</span>
+              <span class="fact-value">BCA — SRM Univ., Sonepat</span>
+            </li>
+            <li>
+              <span class="fact-label">Schooling</span>
+              <span class="fact-value">Gateway Intl. &amp; Ved Model</span>
+            </li>
+            <li>
+              <span class="fact-label">Direct Mail</span>
+              <span class="fact-value">ishukaushik0012@gmail.com</span>
+            </li>
+          </ul>
+
+          <div class="card-footer-links">
+            <a href="mailto:ishukaushik0012@gmail.com" class="social-chip">Email Me &nearr;</a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-chip">GitHub &nearr;</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">01 / Identity</span>
+          <h2>Where Code Mindset Meets People Strategy</h2>
+        </div>
+
+        <div class="about-grid reveal">
+          <div class="about-text">
+            <p>
+              Starting with a <strong>BCA from SRM University, Sonepat</strong> gave me a builder’s perspective—how databases,
+              interfaces, and workflows operate under the hood. Moving into an <strong>MBA specializing in Human Resources at Bennett University</strong>
+              expanded that perspective to what drives organizations most: talent, culture, and human potential.
+            </p>
+            <p>
+              This personal site is my corner of the web to showcase my educational roots from Kalanaur and Sonipat to Greater Noida,
+              alongside projects in People Analytics, HR Technology, and web craft.
+            </p>
+          </div>
+
+          <div class="pillars-grid">
+            <article class="pillar-card">
+              <span class="pillar-num">01</span>
+              <h3>People Analytics</h3>
+              <p>Turning workforce metrics, retention trends, and hiring funnels into clear visual stories.</p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-num">02</span>
+              <h3>HR Tech Fluency</h3>
+              <p>Bridging HR operations with modern software tools, automation, and clean digital portals.</p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-num">03</span>
+              <h3>Talent Strategy</h3>
+              <p>Designing thoughtful candidate experiences, structured onboarding, and engagement loops.</p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-num">04</span>
+              <h3>Builder Roots</h3>
+              <p>Hands-on familiarity with HTML, CSS, JavaScript, SQL, and GitHub workflows.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section with School & University Logos -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">02 / Academic Roots</span>
+          <h2>Education Timeline</h2>
+          <p class="section-subtitle">From Kalanaur and Sonipat to Greater Noida — every milestone along the journey.</p>
+        </div>
+
+        <div class="edu-grid reveal">
+          <!-- MBA: Bennett University -->
+          <article class="edu-card">
+            <div class="edu-top">
+              <div class="logo-box" title="Bennett University">
+                <img
+                  src="https://www.google.com/s2/favicons?domain=bennett.edu.in&sz=128"
+                  alt="Bennett University Logo"
+                  loading="lazy"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+                />
+                <span class="logo-fallback">BU</span>
+              </div>
+              <div class="edu-badges">
+                <span class="badge badge-accent">Current</span>
+                <span class="timeline-date">2025 – 2027</span>
+              </div>
+            </div>
+            <h3>Master of Business Administration (MBA)</h3>
+            <p class="institution">Bennett University &bull; Greater Noida</p>
+            <p class="timeline-desc">
+              Specialization in <strong>Human Resources (HR)</strong>. Focusing on People Analytics, Talent Acquisition,
+              Organizational Behavior, Performance Systems, and Strategic HR Management.
+            </p>
+          </article>
+
+          <!-- BCA: SRM University, Sonepat -->
+          <article class="edu-card">
+            <div class="edu-top">
+              <div class="logo-box" title="SRM University Sonepat">
+                <img
+                  src="https://www.google.com/s2/favicons?domain=srmuniversity.ac.in&sz=128"
+                  alt="SRM University Sonepat Logo"
+                  loading="lazy"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+                />
+                <span class="logo-fallback">SRM</span>
+              </div>
+              <div class="edu-badges">
+                <span class="badge">Graduate</span>
+                <span class="timeline-date">2022 – 2025</span>
+              </div>
+            </div>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p class="institution">SRM University Delhi-NCR &bull; Sonepat</p>
+            <p class="timeline-desc">
+              Built a strong technical core in Web Development, Database Management Systems (SQL), Python,
+              Software Engineering, and collaborative tech projects.
+            </p>
+          </article>
+
+          <!-- 12th: Gateway International School, Sonipat -->
+          <article class="edu-card">
+            <div class="edu-top">
+              <div class="logo-box" title="Gateway International School, Sonipat">
+                <img
+                  src="https://gateway.edu.in/images/gateway-logo.png"
+                  alt="Gateway International School Sonipat Logo"
+                  loading="lazy"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+                />
+                <span class="logo-fallback">GIS</span>
+              </div>
+              <div class="edu-badges">
+                <span class="badge">Class XII</span>
+                <span class="timeline-date">2022</span>
+              </div>
+            </div>
+            <h3>Senior Secondary Education (12th)</h3>
+            <p class="institution">Gateway International School &bull; Sonipat</p>
+            <p class="timeline-desc">
+              Completed senior secondary schooling in Sonipat, developing analytical thinking, communication skills,
+              and active participation in school tech &amp; cultural initiatives.
+            </p>
+          </article>
+
+          <!-- 10th: Ved Model Sr. Sec. School, Kalanaur -->
+          <article class="edu-card">
+            <div class="edu-top">
+              <div class="logo-box" title="Ved Model Sr. Sec. School, Kalanaur">
+                <img
+                  src="https://bingo.icbse.com/v1/business.jpg?action=logo&id=k5d3kj"
+                  alt="Ved Model Sr. Sec. School Kalanaur Logo"
+                  loading="lazy"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';"
+                />
+                <span class="logo-fallback">VMS</span>
+              </div>
+              <div class="edu-badges">
+                <span class="badge">Class X</span>
+                <span class="timeline-date">2020</span>
+              </div>
+            </div>
+            <h3>Secondary Education (10th)</h3>
+            <p class="institution">Ved Model Sr. Sec. School &bull; Kalanaur</p>
+            <p class="timeline-desc">
+              Completed foundational schooling in Kalanaur with strong discipline, curiosity for computers,
+              and leadership in co-curricular activities.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">03 / Capabilities</span>
+          <h2>HR &amp; Tech Toolkit</h2>
+        </div>
+
+        <div class="skills-grid reveal">
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">&#129309;</span>
+              <h3>People &amp; HR Strategy</h3>
+            </div>
+            <ul class="tag-list">
+              <li>Talent Acquisition</li>
+              <li>HR Business Partnering</li>
+              <li>Onboarding Design</li>
+              <li>Employee Engagement</li>
+              <li>Performance Frameworks</li>
+              <li>Employer Branding</li>
+              <li>HR Policy &amp; Compliance</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">&#128202;</span>
+              <h3>People Analytics &amp; HRIS</h3>
+            </div>
+            <ul class="tag-list">
+              <li>People Analytics</li>
+              <li>Excel &amp; Pivot Modeling</li>
+              <li>Power BI Dashboards</li>
+              <li>HRIS Workflows</li>
+              <li>ATS Pipeline Tracking</li>
+              <li>Survey &amp; Retention Metrics</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-header">
+              <span class="skill-icon" aria-hidden="true">&#128187;</span>
+              <h3>Technology &amp; Web Craft</h3>
+            </div>
+            <ul class="tag-list">
+              <li>HTML5 / CSS3</li>
+              <li>JavaScript</li>
+              <li>SQL &amp; DBMS</li>
+              <li>Python Basics</li>
+              <li>Git &amp; GitHub Pages</li>
+              <li>Figma Wireframing</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects & Case Studies Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="eyebrow">04 / Selected Work</span>
+            <h2>Projects &amp; Case Studies</h2>
+            <p class="section-subtitle">A mix of HR strategy case work, people analytics, and technical builds.</p>
+          </div>
+
+          <div class="filter-group" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="hr" role="tab" aria-selected="false">HR &amp; People</button>
+            <button type="button" class="filter-btn" data-filter="tech" role="tab" aria-selected="false">Tech &amp; Analytics</button>
+          </div>
+        </div>
+
+        <div class="projects-grid reveal" id="projects-grid">
+          <article class="project-card" data-category="hr tech">
+            <div class="project-top">
+              <span class="project-tag">People Analytics</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Workforce Attrition &amp; Engagement Dashboard</h3>
+            <p>
+              Built an interactive attrition diagnostics dashboard analyzing tenure bands, department turnover,
+              and engagement survey scores to identify early retention risks.
+            </p>
+            <div class="project-tech">
+              <span>Power BI</span>
+              <span>Excel</span>
+              <span>HR Metrics</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="hr">
+            <div class="project-top">
+              <span class="project-tag">MBA HR Case</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>90-Day Tech Onboarding &amp; Culture Blueprint</h3>
+            <p>
+              Designed a structured 30-60-90 day onboarding playbook for hybrid engineering hires,
+              pairing buddy systems with milestone check-ins to boost early belonging.
+            </p>
+            <div class="project-tech">
+              <span>Employee Experience</span>
+              <span>Onboarding</span>
+              <span>Strategy Deck</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="tech">
+            <div class="project-top">
+              <span class="project-tag">BCA Tech Build</span>
+              <span class="project-year">2025</span>
+            </div>
+            <h3>Employee Self-Service &amp; Leave Portal</h3>
+            <p>
+              Developed a clean web-based portal supporting attendance logs, leave requests,
+              approval status tracking, and relational database storage.
+            </p>
+            <div class="project-tech">
+              <span>HTML/CSS/JS</span>
+              <span>SQL</span>
+              <span>GitHub</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="hr tech">
+            <div class="project-top">
+              <span class="project-tag">HR Tech Concept</span>
+              <span class="project-year">2026</span>
+            </div>
+            <h3>Campus Hiring Funnel &amp; Candidate Tracker</h3>
+            <p>
+              Created a lightweight tracking workflow to score assessments, schedule interviews faster,
+              and reduce candidate response turnaround during placement drives.
+            </p>
+            <div class="project-tech">
+              <span>Talent Ops</span>
+              <span>Automation</span>
+              <span>UX Flow</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Highlights Section -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">05 / Highlights</span>
+          <h2>Experience, Leadership &amp; Credentials</h2>
+        </div>
+
+        <div class="exp-grid reveal">
+          <article class="exp-card">
+            <span class="exp-type">HR Experience</span>
+            <h3>HR &amp; Talent Operations Intern</h3>
+            <p class="institution">PeopleFirst Digital Labs &bull; Summer 2026</p>
+            <ul class="bullet-list">
+              <li>Coordinated candidate screening and interview scheduling across 40+ campus and lateral applicants.</li>
+              <li>Built weekly hiring pipeline trackers in Excel to highlight stage-by-stage conversion ratios.</li>
+              <li>Supported onboarding documentation and employee engagement pulse surveys.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card">
+            <span class="exp-type">Campus &amp; Certifications</span>
+            <h3>Leadership &amp; Continuous Learning</h3>
+            <p class="institution">Bennett University &amp; SRM University</p>
+            <ul class="bullet-list">
+              <li>Active member — HR &amp; People Strategy Club, Bennett University (organized mock interviews &amp; HR case jams).</li>
+              <li>Tech &amp; Event Coordinator during BCA at SRM University, Sonepat.</li>
+              <li>Certifications: People Analytics Fundamentals, Advanced Excel for HR, SQL &amp; Database Essentials.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-wrapper reveal">
+          <div class="contact-info">
+            <span class="eyebrow">06 / Connect</span>
+            <h2>Let’s Talk People, Tech &amp; Ideas</h2>
+            <p>
+              Drop a message anytime—whether it’s about HR tech, people analytics, collaborations,
+              or just connecting over shared interests.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-row">
+                <span class="contact-label">Email</span>
+                <div class="copy-wrap">
+                  <a href="mailto:ishukaushik0012@gmail.com" id="email-text">ishukaushik0012@gmail.com</a>
+                  <button type="button" class="btn-copy" id="copy-email-btn" aria-label="Copy email address">
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-label">Socials</span>
+                <div class="social-links-row">
+                  <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                  <span>&bull;</span>
+                  <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                  <span>&bull;</span>
+                  <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-label">Region</span>
+                <span>Kalanaur &bull; Sonipat &bull; Greater Noida (Delhi-NCR)</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form" novalidate>
+            <h3>Send a Message</h3>
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Ishu Kaushik &bull; Hosted on GitHub Pages.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
