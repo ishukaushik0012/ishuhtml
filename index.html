@@ -37,12 +37,20 @@
     <div class="ig-card">
       <div class="ig-ring-wrap">
         <div class="ig-gradient-ring">
-          <img
-            src="assets/ANKU8277.JPEG"
-            alt="Ishu Kaushik portrait"
-            class="ig-avatar"
-            id="ig-avatar-img"
-          />
+          <button
+            type="button"
+            class="avatar-zoom-btn"
+            data-lightbox-src="assets/ANKU8277.JPEG"
+            aria-label="View larger photo of Ishu Kaushik"
+            title="Click to enlarge photo"
+          >
+            <img
+              src="assets/ANKU8277.JPEG"
+              alt="Ishu Kaushik portrait"
+              class="ig-avatar"
+              id="ig-avatar-img"
+            />
+          </button>
         </div>
         <span class="ig-live-badge" title="Active Space">IG</span>
       </div>
@@ -172,12 +180,20 @@
 
           <div class="profile-badge">
             <div class="ig-gradient-ring small">
-              <img
-                src="assets/ANKU8277.JPEG"
-                alt="Ishu Kaushik portrait"
-                class="ig-avatar-small"
-                id="hero-avatar-img"
-              />
+              <button
+                type="button"
+                class="avatar-zoom-btn"
+                data-lightbox-src="assets/ANKU8277.JPEG"
+                aria-label="View larger photo of Ishu Kaushik"
+                title="Click to enlarge photo"
+              >
+                <img
+                  src="assets/ANKU8277.JPEG"
+                  alt="Ishu Kaushik portrait"
+                  class="ig-avatar-small"
+                  id="hero-avatar-img"
+                />
+              </button>
             </div>
             <div>
               <h2>Ishu Kaushik</h2>
@@ -627,6 +643,27 @@
       <a href="#top" class="back-to-top">Back to top &uarr;</a>
     </div>
   </footer>
+
+  <!-- Photo Lightbox Modal -->
+  <div
+    class="photo-lightbox"
+    id="photo-lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Enlarged portrait photo"
+    hidden
+  >
+    <div class="lightbox-card">
+      <button
+        type="button"
+        class="lightbox-close"
+        id="lightbox-close"
+        aria-label="Close enlarged photo"
+      >&times;</button>
+      <img src="" alt="Ishu Kaushik enlarged portrait" class="lightbox-img" id="lightbox-img" />
+      <p class="lightbox-caption">Ishu Kaushik &bull; @ishu_kaushik__</p>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>

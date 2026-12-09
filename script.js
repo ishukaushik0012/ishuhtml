@@ -169,4 +169,61 @@
   } else {
     revealItems.forEach((el) => el.classList.add("visible"));
   }
+
+  // 9. Portrait Photo Lightbox (Click to Enlarge)
+  const lightbox = document.getElementById("photo-lightbox");
+  const lightboxImg = document.getElementById("lightbox-img");
+  const lightboxClose = document.getElementById("lightbox-close");
+  const zoomTriggers = document.querySelectorAll(".avatar-zoom-btn");
+  let lastFocusedTrigger = null;
+
+  function openLightbox(src, triggerEl) {
+    if (!lightbox || !lightboxImg || !src) return;
+    lastFocusedTrigger = triggerEl || null;
+    lightboxImg.src = src;
+    lightbox.hidden = false;
+    document.body.style.overflow = "hidden";
+    requestAnimationFrame(() => {
+      lightbox.classList.add("open");
+    });
+    if (lightboxClose) lightboxClose.focus();
+  }
+
+  function closeLightbox() {
+    if (!lightbox || lightbox.hidden) return;
+    lightbox.classList.remove("open");
+    document.body.style.overflow = "";
+    setTimeout(() => {
+      if (lightbox.classList.contains("open")) return;
+      lightbox.hidden = true;
+      if (lightboxImg) lightboxImg.src = "";
+      if (lastFocusedTrigger) lastFocusedTrigger.focus();
+    }, 240);
+  }
+
+  zoomTriggers.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const img = btn.querySelector("img");
+      const src = btn.getAttribute("data-lightbox-src") || (img && img.src);
+      openLightbox(src, btn);
+    });
+  });
+
+  if (lightboxClose) {
+    lightboxClose.addEventListener("click", closeLightbox);
+  }
+
+  if (lightbox) {
+    lightbox.addEventListener("click", (event) => {
+      if (event.target === lightbox) {
+        closeLightbox();
+      }
+    });
+  }
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") {
+      closeLightbox();
+    }
+  });
 })();
