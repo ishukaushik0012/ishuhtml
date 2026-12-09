@@ -234,6 +234,7 @@ ul {
   height: 68px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center 18%;
   display: block;
   border: 2.5px solid #ffffff;
   background: #f1f5f9;
@@ -244,6 +245,7 @@ ul {
   height: 56px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center 18%;
   display: block;
   border: 2px solid #ffffff;
   background: #f1f5f9;
