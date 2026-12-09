@@ -284,32 +284,17 @@ ul {
   font-weight: 700;
   color: var(--text);
   word-break: break-word;
+  transition: color var(--transition);
+}
+
+.ig-handle:hover {
+  color: var(--accent);
 }
 
 .ig-tagline {
   font-size: 0.65rem;
   color: var(--accent);
   font-weight: 600;
-}
-
-.ig-upload-btn {
-  font-size: 0.66rem;
-  font-weight: 600;
-  color: var(--text-muted);
-  background: var(--surface-muted);
-  border: 1px dashed var(--border-subtle);
-  border-radius: 10px;
-  padding: 0.3rem 0.45rem;
-  cursor: pointer;
-  text-align: center;
-  width: 100%;
-  transition: color var(--transition), border-color var(--transition), background var(--transition);
-}
-
-.ig-upload-btn:hover {
-  color: var(--accent);
-  border-color: var(--accent);
-  background: var(--surface-hover);
 }
 
 .ig-divider {
@@ -1374,11 +1359,6 @@ ul {
   .ig-meta {
     text-align: left;
     margin-right: auto;
-  }
-
-  .ig-upload-btn {
-    width: auto;
-    padding: 0.38rem 0.7rem;
   }
 
   .ig-divider,

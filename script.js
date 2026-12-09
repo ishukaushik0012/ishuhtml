@@ -15,9 +15,6 @@
   const contactForm = document.getElementById("contact-form");
   const formStatus = document.getElementById("form-status");
   const yearSpan = document.getElementById("current-year");
-  const igPhotoPicker = document.getElementById("ig-photo-picker");
-  const igAvatarImg = document.getElementById("ig-avatar-img");
-  const heroAvatarImg = document.getElementById("hero-avatar-img");
 
   // 1. Dynamic Footer Year
   if (yearSpan) {
@@ -38,35 +35,7 @@
     });
   }
 
-  // 3. Live Local IG Photo Preview (persists in localStorage for instant preview)
-  const savedAvatar = localStorage.getItem("ik-ig-preview");
-  if (savedAvatar) {
-    if (igAvatarImg) igAvatarImg.src = savedAvatar;
-    if (heroAvatarImg) heroAvatarImg.src = savedAvatar;
-  }
-
-  if (igPhotoPicker) {
-    igPhotoPicker.addEventListener("change", (event) => {
-      const file = event.target.files && event.target.files[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = (e) => {
-        const dataUrl = e.target && e.target.result;
-        if (typeof dataUrl === "string") {
-          if (igAvatarImg) igAvatarImg.src = dataUrl;
-          if (heroAvatarImg) heroAvatarImg.src = dataUrl;
-          try {
-            localStorage.setItem("ik-ig-preview", dataUrl);
-          } catch {
-            // Ignore quota exceeded for very large images
-          }
-        }
-      };
-      reader.readAsDataURL(file);
-    });
-  }
-
-  // 4. Mobile Navigation Toggle
+  // 3. Mobile Navigation Toggle
   if (mobileMenuBtn && navMenu) {
     mobileMenuBtn.addEventListener("click", () => {
       const isOpen = navMenu.classList.toggle("open");
